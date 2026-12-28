@@ -2,6 +2,19 @@
 
 Todas as alterações importantes do CollabNinaXIsa / Farpasbook são registradas aqui.
 
+## 2026-12-28 — docs de apoio
+
+### Adicionado
+
+- `docs/README.md` — índice dos documentos de apoio da collab.
+- `docs/COMO-EDITAR-JUNTAS.md` — fluxo para Nina e Iza editarem juntas sem sobrescrever o trabalho uma da outra (pull antes, branch/PR para mudança grande, convenções de posts/artes, checklist e commits).
+- `docs/IDEIAS-E-PLACAR.md` — troca de ideias de vídeo e placar da rivalidade de conteúdo (quem posta mais), com ideias iniciais para o Farpasbook.
+
+### Alterado
+
+- `README.md` ganhou a galeria de miniaturas na lista de recursos e a seção "Docs de apoio (Nina x Iza)" com links para os docs e o changelog.
+
+
 ## 2026-12-28 — layout completo
 
 ### Corrigido

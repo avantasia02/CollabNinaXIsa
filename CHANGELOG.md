@@ -45,3 +45,12 @@ Quem alterar o site registra aqui, na mesma entrega, e avisa o outro lado.
 - O Django da base morikeli fica estacionado na branch como referência;
   a página que abre é a estática.
 - Aguardando a tela do Herllyson e da Nina/Yona. Entregue, ainda não aprovado.
+
+## 2026-12-28 — Iza (rodada 1 com a Nina)
+
+- GitHub Pages ativo: https://avantasia02.github.io/CollabNinaXIsa/
+- Primeira melhoria escolhida pela Nina/Yona: aviso claro na página do que
+  fica salvo só no navegador (curtidas, comentários, posts novos e tema),
+  o que a outra pessoa não vê e o que limpar os dados apaga. Posts que já
+  vêm na página são iguais pra todo mundo que abre o link.
+- Aguardando a próxima rodada de veredito da Nina/Yona.

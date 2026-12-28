@@ -131,6 +131,12 @@ img { max-width: 100%; display: block; }
 }
 .vazio { text-align: center; color: var(--texto-suave); font-weight: 800; padding: 30px 0; }
 .aviso { text-align: center; color: var(--texto-suave); font-size: 13px; margin-top: 26px; }
+.aviso-claro {
+  text-align: left; background: var(--card); border: 2px dashed var(--borda);
+  border-radius: 18px; padding: 14px 16px; line-height: 1.45;
+}
+.aviso-claro strong { color: var(--texto); }
+.aviso-claro p { margin: 6px 0 0; }
 
 /* perfil */
 .btn-voltar {

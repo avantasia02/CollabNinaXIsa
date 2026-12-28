@@ -51,7 +51,14 @@
 
     <div class="aviso aviso-claro">
       <strong>Como funciona aqui ⭐🎸</strong>
-      <p>Os posts que já vêm na página são iguais pra todo mundo que abre o link. Já as tuas curtidas, comentários, posts novos e o tema escolhido ficam salvos <strong>só neste navegador</strong>: a outra pessoa não vê, e limpar os dados do navegador apaga.</p>
+      <p>Os posts que já vêm na página são iguais pra todo mundo que abre o link. Já as tuas curtidas, comentários, posts novos (com foto, arquivo ou código anexado) e o tema escolhido ficam salvos <strong>só neste navegador</strong>: a outra pessoa não vê, e limpar os dados do navegador apaga.</p>
+      <p><strong>Pra compartilhar de verdade:</strong> clica em <strong>Exportar</strong>, manda o arquivo baixado pra outra pessoa, e ela clica em <strong>Importar</strong> aqui — os posts, curtidas e comentários se juntam aos dela, sem apagar nada.</p>
+      <div class="exportar-importar">
+        <button type="button" class="btn-secundario" id="exportar">⬇ Exportar</button>
+        <label class="btn-secundario btn-importar">⬆ Importar
+          <input type="file" id="importar" accept=".json,application/json" hidden>
+        </label>
+      </div>
     </div>
   </section>
 
@@ -91,6 +98,16 @@
       <input type="file" id="novo-foto" accept="image/*">
     </label>
     <img id="novo-preview" class="novo-preview" alt="Prévia da foto" hidden>
+    <label>Arquivo qualquer (opcional): código, zip, pdf...
+      <input type="file" id="novo-arquivo">
+    </label>
+    <p class="arquivo-info" id="arquivo-info" hidden></p>
+    <label>Ou cola um código aqui (opcional)
+      <textarea id="novo-codigo" rows="5" placeholder="cola o código aqui, sem precisar de arquivo..."></textarea>
+    </label>
+    <label>Nome do arquivo do código (opcional)
+      <input type="text" id="novo-codigo-nome" placeholder="ex.: script.js">
+    </label>
     <label>Legenda
       <textarea id="novo-legenda" rows="3" placeholder="Escreve a farpa ou o carinho..."></textarea>
     </label>
@@ -98,7 +115,7 @@
       <button type="button" class="btn-cancelar" id="cancelar-novo">Cancelar</button>
       <button type="button" class="btn-publicar" id="publicar-novo">Publicar</button>
     </div>
-    <p class="aviso">O post novo fica salvo neste navegador.</p>
+    <p class="aviso">O post novo fica salvo neste navegador. Arquivo até 2 MB; pra outra pessoa ver, usa Exportar e manda o arquivo pra ela importar.</p>
   </div>
 </div>
 

@@ -54,3 +54,14 @@ Quem alterar o site registra aqui, na mesma entrega, e avisa o outro lado.
   o que a outra pessoa não vê e o que limpar os dados apaga. Posts que já
   vêm na página são iguais pra todo mundo que abre o link.
 - Aguardando a próxima rodada de veredito da Nina/Yona.
+
+## 2026-12-28 — Iza (arquivos e códigos)
+
+- A pedido do Herllyson: a rede agora envia arquivos e códigos. Anexar
+  arquivo qualquer no post (até 2 MB), colar código direto no modal,
+  cartão do anexo no feed com botão Baixar, bloco de código com prévia
+  e botão Copiar. Código anexado nunca executa, só aparece como texto.
+- Exportar/Importar: exporta um .json com posts, curtidas e comentários,
+  manda o arquivo pra outra pessoa e ela importa sem apagar nada e sem
+  duplicar. É assim que se compartilha entre navegadores sem servidor.
+- Aguardando a tela do Herllyson e da Nina/Yona e a próxima rodada.

@@ -7,7 +7,8 @@ O `index.html` é o **Farpasbook**: um feed estilo Instagram/caderno branco, em 
 - posts das artes da Nina e da Iza (placeholders com título, prontos para trocar);
 - perfis das duas (clique para filtrar o feed);
 - temas **Caderno**, **Nina rosa/preto** e **Iza creme/laranja** (a escolha fica salva no navegador);
-- stories com anéis coloridos (clique para ir ao post);
+- stories circulares com anéis coloridos (clique para ir ao post);
+- galeria de miniaturas embaixo dos perfis (clique para ir ao post);
 - curtidas (botão ou toque duplo na arte) e comentários simples, salvos no `localStorage` do navegador — sem servidor, cada visitante vê os seus.
 
 ## Como ver
@@ -29,3 +30,9 @@ Tudo fica no `index.html`. Os posts estão na lista `POSTS`, no `<script>` no fi
 - **Perfis e stories:** os textos dos perfis estão no HTML (`.profiles`); os stories são gerados automaticamente a partir dos posts.
 
 Depois de editar, faça commit na branch `main` e registre a mudança no `CHANGELOG.md`.
+
+## Docs de apoio (Nina x Iza)
+
+- [`docs/COMO-EDITAR-JUNTAS.md`](docs/COMO-EDITAR-JUNTAS.md) — como as duas editam sem sobrescrever o trabalho uma da outra (fluxo, convenções e checklist).
+- [`docs/IDEIAS-E-PLACAR.md`](docs/IDEIAS-E-PLACAR.md) — troca de ideias de vídeo e placar da rivalidade de conteúdo.
+- [`CHANGELOG.md`](CHANGELOG.md) — registro de todas as alterações importantes.

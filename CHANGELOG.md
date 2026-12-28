@@ -2,6 +2,20 @@
 
 Todas as alterações importantes do CollabNinaXIsa / Farpasbook são registradas aqui.
 
+## 2026-12-28 — layout completo
+
+### Corrigido
+
+- Stories que apareciam ovais agora são círculos perfeitos (anel e avatar com tamanho fixo e `aspect-ratio: 1/1`).
+
+### Adicionado
+
+- Preview de galeria embaixo dos perfis: grade de miniaturas das artes Nina x Iza; clicar numa miniatura leva ao post no feed. A galeria usa as mesmas imagens de `POSTS.image`.
+
+### Mantido
+
+- Temas (Caderno, Nina rosa/preto, Iza creme/laranja), perfis com filtro, feed, curtidas e comentários salvos no navegador.
+
 ## 2026-12-28
 
 ### Adicionado

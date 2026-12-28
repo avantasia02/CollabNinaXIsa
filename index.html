@@ -13,17 +13,22 @@ header{position:sticky;top:0;z-index:5;display:flex;gap:12px;align-items:center;
 .logo{font-size:28px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--accent)}
 button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:7px 12px}button.on,button:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 main{max-width:980px;margin:auto;padding:18px 14px 50px}
-.stories{display:flex;gap:18px;overflow:auto;padding:8px 2px 16px}.story{text-align:center;background:none;border:0;color:var(--ink);min-width:78px}
-.ring{width:72px;height:72px;margin:auto;border-radius:50%;padding:4px;background:conic-gradient(var(--accent),var(--accent2),#7c5cff,var(--accent))}
-.ring i{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--paper);font-size:30px;font-style:normal;border:3px solid var(--paper)}
-.profiles{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:8px 0 18px}.profile{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);text-align:left}
-.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:32px;color:#fff}.nina .avatar{background:linear-gradient(135deg,#111,#ff4fa3)}.iza .avatar{background:linear-gradient(135deg,#f06414,#ffd9a8)}
+.stories{display:flex;gap:18px;overflow-x:auto;padding:8px 2px 16px;align-items:flex-start}
+.story{flex:0 0 auto;width:96px;text-align:center;background:none;border:0;color:var(--ink);padding:0;border-radius:16px}
+.ring{display:block;width:72px;height:72px;aspect-ratio:1/1;flex:none;margin:0 auto 6px;border-radius:50%;padding:4px;background:conic-gradient(var(--accent),var(--accent2),#7c5cff,var(--accent))}
+.ring i{display:grid;place-items:center;width:100%;height:100%;aspect-ratio:1/1;border-radius:50%;background:var(--paper);font-size:30px;font-style:normal;border:3px solid var(--paper)}
+.profiles{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:8px 0 18px}.profile{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);text-align:left;border-radius:20px}
+.avatar{display:grid;width:64px;height:64px;aspect-ratio:1/1;border-radius:50%;place-items:center;font-size:32px;color:#fff}.nina .avatar{background:linear-gradient(135deg,#111,#ff4fa3)}.iza .avatar{background:linear-gradient(135deg,#f06414,#ffd9a8)}
+.gallerybox{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow);margin:0 0 18px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.thumb{position:relative;aspect-ratio:1/1;border:0;border-radius:14px;overflow:hidden;padding:10px;color:#fff;display:grid;place-items:center;text-align:center}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.thumb b{position:relative;font-size:15px;text-shadow:0 2px 8px #0009}.thumb span{position:relative;font-size:30px}
 .filters{display:flex;gap:8px;margin:14px 0}.feed{display:grid;gap:22px}.post{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
-.posthead{display:flex;gap:10px;align-items:center;padding:13px 16px}.mini{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800}.mini.nina{background:#e84393}.mini.iza{background:#f06414}
+.posthead{display:flex;gap:10px;align-items:center;padding:13px 16px}.mini{flex:none;width:42px;height:42px;aspect-ratio:1/1;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800}.mini.nina{background:#e84393}.mini.iza{background:#f06414}
 .art{aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:28px;color:#fff;cursor:pointer}.art img{width:100%;height:100%;object-fit:cover;display:block}.art h2{font-size:clamp(28px,6vw,52px);margin:0;text-shadow:0 3px 14px #0007}.art p{opacity:.92}
 .body{padding:13px 16px 17px}.actions{display:flex;gap:8px;align-items:center}.like.liked{background:var(--accent);color:#fff}.comments{margin:12px 0;padding-left:18px}.comments:empty{display:none}
 form{display:flex;gap:8px}input{flex:1;min-width:0;padding:10px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
-small,.muted{color:var(--muted)}@media(max-width:640px){.profiles{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}}
+small,.muted{color:var(--muted)}@media(max-width:640px){.profiles{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}.gallery{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
@@ -35,6 +40,11 @@ small,.muted{color:var(--muted)}@media(max-width:640px){.profiles{grid-template-
 <button class="profile nina" data-filter="Nina"><span class="avatar">🖤</span><h2>Nina</h2><p>@nina.farpas</p><p class="muted">Rosa, preto e zero paciência. Rainha das farpas elegantes.</p></button>
 <button class="profile iza" data-filter="Iza"><span class="avatar">🧡</span><h2>Iza</h2><p>@iza.responde</p><p class="muted">Creme, laranja e resposta na ponta da língua.</p></button>
 </section>
+<section class="gallerybox" aria-label="Galeria">
+<h2>🖼️ Galeria Nina x Iza</h2>
+<p class="muted">Preview das artes — clique numa miniatura para ir ao post no feed.</p>
+<div class="gallery" id="gallery"></div>
+</section>
 <div class="filters"><button data-filter="" class="on">Todos</button><button data-filter="Nina">Só Nina</button><button data-filter="Iza">Só Iza</button></div>
 <section class="feed" id="feed"></section>
 </main>
@@ -43,6 +53,7 @@ small,.muted{color:var(--muted)}@media(max-width:640px){.profiles{grid-template-
    TROQUE AS IMAGENS AQUI: cole a URL pública da arte em image.
    Exemplo: image:"https://.../arte.png"  (vazio = placeholder)
    Também pode usar arquivo do repositório: image:"artes/nina.png"
+   A galeria e os stories usam as mesmas imagens automaticamente.
    ============================================================ */
 const POSTS=[
 {id:"primeira-farpa",author:"Nina",title:"Primeira farpa",caption:"Começou. E não fui eu que comecei (fui sim).",image:"",emoji:"🖤",colors:["#171017","#ff4fa3"]},
@@ -56,10 +67,13 @@ const $=s=>document.querySelector(s), store=(k,v)=>v===undefined?JSON.parse(loca
 let likes=store("farpas-likes")||{}, comments=store("farpas-comments")||{}, filter="";
 const savedTheme=localStorage.getItem("farpas-theme"); if(savedTheme)document.documentElement.dataset.theme=savedTheme;
 document.querySelectorAll("[data-set-theme]").forEach(b=>b.onclick=()=>{document.documentElement.dataset.theme=b.dataset.setTheme;localStorage.setItem("farpas-theme",b.dataset.setTheme)});
-$("#stories").innerHTML=POSTS.map(p=>'<button class="story" data-story="'+p.id+'"><span class="ring"><i>'+p.emoji+'</i></span><br>'+p.author+'<br><small>'+p.title+'</small></button>').join("");
-document.querySelectorAll("[data-story]").forEach(b=>b.onclick=()=>{filter="";render();document.getElementById("post-"+b.dataset.story)?.scrollIntoView({behavior:"smooth"})});
-document.querySelectorAll("[data-filter]").forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll(".filters button").forEach(x=>x.classList.toggle("on",x.dataset.filter===filter));render()});
 function esc(s){return s.replace(/[&<>\"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function goToPost(id){filter="";document.querySelectorAll(".filters button").forEach(x=>x.classList.toggle("on",x.dataset.filter===""));render();document.getElementById("post-"+id)?.scrollIntoView({behavior:"smooth"})}
+$("#stories").innerHTML=POSTS.map(p=>'<button class="story" data-story="'+p.id+'"><span class="ring"><i>'+p.emoji+'</i></span>'+p.author+'<br><small>'+esc(p.title)+'</small></button>').join("");
+document.querySelectorAll("[data-story]").forEach(b=>b.onclick=()=>goToPost(b.dataset.story));
+$("#gallery").innerHTML=POSTS.map(p=>'<button class="thumb" data-gallery="'+p.id+'" style="background:linear-gradient(135deg,'+p.colors[0]+','+p.colors[1]+')" aria-label="'+esc(p.title)+'">'+(p.image?'<img src="'+esc(p.image)+'" alt="'+esc(p.title)+'">':'<span>'+p.emoji+'</span>')+'<b>'+esc(p.title)+'</b></button>').join("");
+document.querySelectorAll("[data-gallery]").forEach(b=>b.onclick=()=>goToPost(b.dataset.gallery));
+document.querySelectorAll("[data-filter]").forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll(".filters button").forEach(x=>x.classList.toggle("on",x.dataset.filter===filter));render()});
 function render(){
  $("#feed").innerHTML=POSTS.filter(p=>!filter||p.author===filter).map(p=>{
   const liked=!!likes[p.id], count=(p.author==="Nina"?128:117)+(liked?1:0), list=(comments[p.id]||[]).map(c=>"<li>"+esc(c)+"</li>").join("");

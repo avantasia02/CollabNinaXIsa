@@ -1,12 +1,118 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="iza">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nina x Iza</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iza x Nina — melhores amigas-inimigas</title>
+<meta name="description" content="A rede social da Iza e da Nina: melhores amigas-inimigas, fotos, farpas e carinho.">
+<link rel="icon" href="assets/avatar-iza.webp">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Nina x Iza</h1>
-  <p>melhores amigas-inimigas</p>
+
+<header class="topo">
+  <button class="logo" id="logo" type="button" title="Voltar pro feed">
+    <span class="logo-estrela">★</span> Iza <span class="logo-x">x</span> Nina <span class="logo-guitarra">🎸</span>
+  </button>
+  <div class="topo-acoes">
+    <div class="temas" role="group" aria-label="Tema da página">
+      <button type="button" class="tema-btn" data-tema="iza">★ Iza</button>
+      <button type="button" class="tema-btn" data-tema="nina">🎸 Nina</button>
+    </div>
+    <button type="button" class="btn-novo" id="abrir-novo">+ Postar</button>
+  </div>
+</header>
+
+<main class="conteudo">
+
+  <!-- FEED -->
+  <section id="visao-feed">
+    <p class="slogan">melhores amigas-inimigas 💛🖤</p>
+
+    <div class="stories" id="stories" aria-label="Stories"></div>
+
+    <div class="busca">
+      <input type="search" id="busca" placeholder="Buscar por legenda ou quem postou..." aria-label="Buscar posts">
+    </div>
+
+    <div class="perfis-atalho">
+      <button type="button" class="atalho" data-perfil="iza">
+        <img src="assets/avatar-iza.webp" alt="Foto da Iza">
+        <span><strong>@iza</strong><small>ver perfil</small></span>
+      </button>
+      <button type="button" class="atalho" data-perfil="nina">
+        <img src="assets/avatar-nina.webp" alt="Foto da Nina">
+        <span><strong>@nina</strong><small>ver perfil</small></span>
+      </button>
+    </div>
+
+    <div id="feed"></div>
+    <p class="vazio" id="feed-vazio" hidden>Nenhum post encontrado. Tenta outra busca ⭐</p>
+
+    <p class="aviso">Versão estática: curtidas, comentários e posts novos ficam salvos neste navegador.</p>
+  </section>
+
+  <!-- PERFIL -->
+  <section id="visao-perfil" hidden>
+    <button type="button" class="btn-voltar" id="voltar-feed">← Voltar pro feed</button>
+    <div class="perfil-cabeca">
+      <img class="perfil-foto" id="perfil-foto" src="" alt="">
+      <div class="perfil-info">
+        <h1 id="perfil-nome"></h1>
+        <p class="perfil-arroba" id="perfil-arroba"></p>
+        <p class="perfil-bio" id="perfil-bio"></p>
+        <div class="contadores">
+          <span><strong id="cont-posts">0</strong> posts</span>
+          <span><strong id="cont-seguidores">0</strong> seguidores</span>
+          <span><strong id="cont-seguindo">0</strong> seguindo</span>
+        </div>
+      </div>
+    </div>
+    <div class="grade" id="perfil-grade"></div>
+    <p class="vazio" id="perfil-vazio" hidden>Ainda sem fotos por aqui.</p>
+  </section>
+
+</main>
+
+<!-- NOVO POST -->
+<div class="fundo-modal" id="modal-novo" hidden>
+  <div class="modal" role="dialog" aria-label="Novo post">
+    <h2>Novo post</h2>
+    <label>Quem posta?
+      <select id="novo-autor">
+        <option value="iza">★ Iza</option>
+        <option value="nina">🎸 Nina</option>
+      </select>
+    </label>
+    <label>Foto do aparelho (opcional)
+      <input type="file" id="novo-foto" accept="image/*">
+    </label>
+    <img id="novo-preview" class="novo-preview" alt="Prévia da foto" hidden>
+    <label>Legenda
+      <textarea id="novo-legenda" rows="3" placeholder="Escreve a farpa ou o carinho..."></textarea>
+    </label>
+    <div class="modal-acoes">
+      <button type="button" class="btn-cancelar" id="cancelar-novo">Cancelar</button>
+      <button type="button" class="btn-publicar" id="publicar-novo">Publicar</button>
+    </div>
+    <p class="aviso">O post novo fica salvo neste navegador.</p>
+  </div>
+</div>
+
+<!-- STORY -->
+<div class="fundo-modal" id="modal-story" hidden>
+  <div class="modal modal-story" role="dialog" aria-label="Story">
+    <img id="story-foto" src="" alt="">
+    <p id="story-legenda"></p>
+    <button type="button" class="btn-cancelar" id="fechar-story">Fechar</button>
+  </div>
+</div>
+
+<footer class="rodape">
+  <p>Iza x Nina — melhores amigas-inimigas ★🎸</p>
+  <p class="aviso">Feito pelas duas, pra ver no navegador, sem instalar nada.</p>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>

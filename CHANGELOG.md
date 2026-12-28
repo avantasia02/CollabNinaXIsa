@@ -29,3 +29,19 @@ Quem alterar o site registra aqui, na mesma entrega, e avisa o outro lado.
 - Testes nesta VM (Python 3.12): `manage.py check` sem problemas, migrations aplicadas em banco novo, login/cadastro respondendo 200, feed logado 200, temas carregando.
 - Aguardando teste do Herllyson na tela dele: rodar local, criar conta,
   entrar, ver o feed e trocar os temas. Entregue, ainda não aprovado.
+
+## 2026-12-28 — Iza (correção pra estático)
+
+- A pedido do Yona/Nina, que não vão instalar Python/Django: a rede social
+  Iza x Nina agora tem versão ESTÁTICA em HTML, CSS e JavaScript puro
+  (`index.html`, `style.css`, `script.js`, `assets/`), que abre direto no
+  navegador e roda no GitHub Pages, sem instalar nada.
+- Cara de Instagram com identidade própria: feed com as fotos reais das
+  duas, stories, perfis clicáveis da Iza e da Nina com grade de fotos,
+  curtir, comentar, busca, criar post novo e botão de tema no topo
+  (★ Iza creme/laranja, 🎸 Nina rosa/preto), escolha salva no navegador.
+- Curtidas, comentários e posts novos ficam salvos no navegador de quem
+  abre (localStorage) — aviso discreto disso na própria página.
+- O Django da base morikeli fica estacionado na branch como referência;
+  a página que abre é a estática.
+- Aguardando a tela do Herllyson e da Nina/Yona. Entregue, ainda não aprovado.

@@ -1,0 +1,31 @@
+/* Iza x Nina — temas. Iza: creme/laranja. Nina: rosa/preto rock star. */
+:root, html[data-theme="iza"] {
+  --bg:#fff6e9; --surface:#ffffff; --text:#161616; --muted:#6b5d4f;
+  --primary:#f2761d; --primary-text:#ffffff; --accent:#ffc93c; --touch:#7b4bb7;
+  --border:#f0ddc4; --sidebar:#fffaf2;
+}
+html[data-theme="nina"] {
+  --bg:#0d0d10; --surface:#1a1a20; --text:#fff5f8; --muted:#c9a7b4;
+  --primary:#ff2e88; --primary-text:#ffffff; --accent:#ff7ab8; --touch:#ff2e88;
+  --border:#3a2430; --sidebar:#141418;
+}
+body { background-color:var(--bg) !important; color:var(--text); }
+.main { background-color:var(--bg) !important; }
+a { color:var(--text); }
+.card, .modal-content, .dropdown-menu { background-color:var(--surface) !important; color:var(--text); border-color:var(--border); }
+#sidebar { background-color:var(--sidebar) !important; }
+a.sidebar-link { color:var(--text); }
+a.sidebar-link:hover { background-color:var(--border); }
+.btn-primary { background-color:var(--primary) !important; border-color:var(--primary) !important; color:var(--primary-text) !important; }
+.text-muted { color:var(--muted) !important; }
+.form-control { background-color:var(--surface); color:var(--text); border-color:var(--border); }
+.form-control:focus { border-color:var(--primary); box-shadow:0 0 0 .2rem color-mix(in srgb, var(--primary) 25%, transparent); }
+.brand-word { font-size:2rem; font-weight:800; letter-spacing:-.02em; color:var(--text); text-align:center; }
+.brand-word span { color:var(--primary); }
+.brand-word.big { font-size:3rem; }
+.brand-word.small { font-size:1.15rem; white-space:nowrap; }
+.brand-star { color:var(--accent); font-size:1.5rem; }
+.brand-panel { margin-top:18vh; text-align:center; padding:2rem 1rem; border:2px dashed var(--primary); border-radius:1.5rem; background:var(--surface); }
+.theme-switch { position:fixed; top:.75rem; right:.75rem; z-index:2000; display:flex; gap:.25rem; padding:.25rem; border-radius:999px; background:var(--surface); border:1px solid var(--border); box-shadow:0 4px 16px rgba(0,0,0,.15); }
+.theme-switch button { border:0; border-radius:999px; padding:.35rem .9rem; font-weight:700; background:transparent; color:var(--text); cursor:pointer; }
+.theme-switch button[aria-pressed="true"] { background:var(--primary); color:var(--primary-text); }
